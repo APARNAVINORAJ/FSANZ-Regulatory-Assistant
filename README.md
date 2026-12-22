@@ -1,6 +1,6 @@
 # 🍽️ FSANZ Regulatory Affairs Assistant
 
-> **Team project:** Built as an RMIT Work Integrated Learning (WIL) project with Food Systems Collective (Mar–Jun 2026). Original repository: [jaisurya14/FSANZ-Regulatory-Assistant](https://github.com/jaisurya14/FSANZ-Regulatory-Assistant). API keys are not included; copy `.env.example` to `.env` and add your own.
+> **Team project:** Built as an RMIT Work Integrated Learning (WIL) project with Food Systems Collective (Mar–Jun 2026). 
 
 An AI-powered chatbot that helps users navigate **Food Standards Australia New Zealand (FSANZ)** regulations using Retrieval-Augmented Generation (RAG). Built as part of a Master of Data Science group project.
 
